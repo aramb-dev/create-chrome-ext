@@ -1,12 +1,12 @@
 "use client";
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { BookOpen, Rocket, Settings, Code, Layers, Chrome, HelpCircle } from 'lucide-react';
+import { BookOpen, Rocket, Settings, Code, Layers, Chrome, HelpCircle, LucideIcon } from 'lucide-react';
 
 interface NavItem {
   title: string;
   href: string;
-  icon: React.ComponentType<any>;
+  icon: LucideIcon;
   description?: string;
 }
 
