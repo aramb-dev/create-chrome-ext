@@ -3,13 +3,12 @@ declare global {
     interface IntrinsicElements {
       Section: {
         children: React.ReactNode;
-        icon?: React.ComponentType<any>;
       };
       Alert: {
         children: React.ReactNode;
         type?: 'warning' | 'info' | 'error';
       };
-      BackLink: {};
+      BackLink: Record<string, never>;
       DocsNavigation: {
         previous?: {
           href: string;

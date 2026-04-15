@@ -1,5 +1,5 @@
 import type { MDXComponents } from 'mdx/types';
-import { ArrowLeft, BookOpen, Package, Settings, FolderTree, Code, AlertTriangle } from 'lucide-react';
+import { ArrowLeft, BookOpen, Package, Settings, AlertTriangle } from 'lucide-react';
 import Link from 'next/link';
 import DocsNavigation from '@/app/components/DocsNavigation';
 
@@ -93,7 +93,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     },
 
     // Custom section wrapper
-    Section: ({ children, icon: Icon = BookOpen }: { children: React.ReactNode; icon?: React.ComponentType<any> }) => (
+    Section: ({ children }: { children: React.ReactNode }) => (
       <section className="mb-16">
         <div className="bg-gray-800/50 rounded-lg border border-gray-700 p-8">
           {children}

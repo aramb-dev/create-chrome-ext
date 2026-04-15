@@ -1,5 +1,5 @@
 import React from 'react';
-import { Layers, FileCheck, Play, Zap, Shield, Code } from 'lucide-react';
+import { Layers, FileCheck, Zap } from 'lucide-react';
 
 const Features = () => {
   return (
@@ -17,7 +17,7 @@ const Features = () => {
             </div>
             <h4 className="text-xl font-semibold text-white">Multiple Templates</h4>
           </div>
-          <p className="mt-4 text-gray-400">Choose from Vanilla JS, React + Vite, or React + Next.js to match your project's needs.</p>
+          <p className="mt-4 text-gray-400">Choose from Vanilla JS, React + Vite, or React + Next.js to match your project&apos;s needs.</p>
         </div>
         {/* Feature 2 */}
         <div className="bg-gray-800/50 p-6 rounded-lg border border-gray-700">
@@ -27,7 +27,7 @@ const Features = () => {
             </div>
             <h4 className="text-xl font-semibold text-white">Manifest V3 Ready</h4>
           </div>
-          <p className="mt-4 text-gray-400">Generates a fully compliant `manifest.json` with sensible defaults, so you're up-to-date from the start.</p>
+          <p className="mt-4 text-gray-400">Generates a fully compliant `manifest.json` with sensible defaults, so you&apos;re up-to-date from the start.</p>
         </div>
         {/* Feature 3 */}
         <div className="bg-gray-800/50 p-6 rounded-lg border border-gray-700">
